@@ -10,14 +10,14 @@
     "method": "run"
   },
   "main": [
-    "ModelLoader.js",
     "Simple3dShapes.js",
     "Bunny3d.js"
   ],
   "library": [
     "DomBasics.js",
     "UITools.js",
-    "ThreeJSLoader.js"
+    "ThreeJSLoader.js",
+    "ModelLoader.js"
   ],
   "styles": [
     "basic3d.css"
